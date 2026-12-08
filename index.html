@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula Fácil</title>
+<meta name="description" content="Controle de aulas particulares: alunos, agenda, pacotes de aulas e lembretes no WhatsApp.">
+<meta name="theme-color" content="#1E2A5A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo"><div class="marca"><span class="logo" aria-hidden="true"></span><div><b>Aula Fácil</b><small id="negocio"></small></div></div></header>
+<main id="app"></main>
+<nav class="abas" id="abas" aria-label="Seções">
+  <button type="button" data-tab="hoje" aria-current="page">Hoje</button>
+  <button type="button" data-tab="alunos">Alunos</button>
+  <button type="button" data-tab="ajustes">Ajustes</button>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>
